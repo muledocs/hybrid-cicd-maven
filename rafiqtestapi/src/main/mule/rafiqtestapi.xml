@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd">
+	<flow name="rafiqtestapiFlow" doc:id="405a7fba-ca38-45d4-9ecf-b7ee9750b3d8" >
+		<http:listener doc:name="Listener" doc:id="2786420c-f94a-4e47-8d9b-7cea387949d0" config-ref="Global_HTTP_Listener_config" path="/test"/>
+		<logger level="INFO" doc:name="Logger" doc:id="f894575a-28e2-4480-80ce-d9522a16e5a4" message="Hello rafiq"/>
+	</flow>
+</mule>
